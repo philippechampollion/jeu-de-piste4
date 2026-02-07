@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Défi du Jeudi - Bella Roma</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', serif;
+            /* Dégradé aux couleurs de l'Italie */
+            background: linear-gradient(90deg, #008C45 33%, #F4F5F0 33%, #F4F5F0 66%, #CD212A 66%);
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            max-width: 450px;
+            width: 85%;
+            border: 4px solid #CD212A;
+        }
+        h1 { color: #008C45; font-size: 1.8rem; margin-top: 0; }
+        .emoji-header { font-size: 50px; margin-bottom: 10px; }
+        
+        .mission-box {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: left;
+            margin: 20px 0;
+            border-left: 8px solid #008C45;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        .lyrics {
+            font-style: italic;
+            color: #666;
+            margin: 15px 0;
+            font-size: 0.9rem;
+        }
+
+        .btn-validate {
+            background-color: #CD212A;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+        .btn-validate:hover { background-color: #a01a21; transform: scale(1.05); }
+
+        .indice-reveal {
+            display: none;
+            margin-top: 25px;
+            padding: 20px;
+            background-color: #e8f5e9;
+            border-radius: 15px;
+            border: 3px dashed #008C45;
+            animation: slideIn 0.5s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="emoji-header">🇮🇹🎤</div>
+        <h1>Étape 4 : La Dolce Vita</h1>
+        
+        <p>Héloïse, prépare tes cordes vocales, Rome t'écoute !</p>
+
+        <div class="mission-box">
+            🎯 <b>Mission :</b> Chanter <i>"Sarà perché ti amo"</i>.<br><br>
+            🔊 <b>Volume :</b> Assez fort pour que les gladiateurs t'entendent !<br><br>
+            🏛️ <b>Bonus :</b> Devant un monument, c'est encore mieux.<br><br>
+            🎥 <b>Preuve :</b> Vidéo obligatoire à envoyer à Philippe.
+        </div>
+
+        <p class="lyrics">"Che confusione, sarà perché ti amo..." 🎶</p>
+
+        <button class="btn-validate" onclick="showIndice()">J'ai chanté comme une star !</button>
+
+        <div id="indice-box" class="indice-reveal">
+            🇮🇹 <b>MAMMA MIA ! Quel talent !</b><br>
+            Ton quatrième indice clé est :<br>
+            <span style="font-size: 45px; color: #008C45;"><strong>N</strong></span>
+        </div>
+    </div>
+
+    <script>
+        function showIndice() {
+            document.getElementById('indice-box').style.display = 'block';
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
